@@ -1,15 +1,15 @@
 {
  "user": "Jacob22092",
- "generated_at": "2026-12-16T17:14:00+00:00",
+ "generated_at": "2026-12-17T13:04:04+00:00",
  "range": {
   "from": "2025-12-14",
-  "to": "2026-12-16"
+  "to": "2026-12-17"
  },
- "total": 600,
+ "total": 603,
  "current_streak": {
-  "length": 6,
+  "length": 7,
   "start": "2026-12-11",
-  "end": "2026-12-16"
+  "end": "2026-12-17"
  },
  "longest_streak": {
   "length": 66,
@@ -20,8 +20,8 @@
   "date": "2026-04-17",
   "count": 33
  },
- "active_days": 106,
- "avg_per_active_day": 5.7,
+ "active_days": 107,
+ "avg_per_active_day": 5.6,
  "monthly": [
   {
    "month": "2025-12",
@@ -73,7 +73,7 @@
   },
   {
    "month": "2026-12",
-   "total": 28
+   "total": 31
   }
  ],
  "days": [
@@ -1914,7 +1914,12 @@
   },
   {
    "date": "2026-12-16",
-   "count": 3,
+   "count": 4,
+   "level": 1
+  },
+  {
+   "date": "2026-12-17",
+   "count": 2,
    "level": 1
   }
  ]
